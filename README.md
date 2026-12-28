@@ -54,4 +54,6 @@ For a short actual WebM demonstration, install the official Playwright video enc
 
 This runs a real browser and records Save, Favorite, Complete, Filter, Search, and Sync at a readable pace (typically 10–18 seconds depending on load). It writes evidence/toolbar-motion.webm only after an actual capture succeeds. Alternatively record a normal browser using your own screen recorder: open the running page, select the default task, invoke those six actions once each, and hold for a second on the final feedback. Do not pass the original SVG reference off as a screenshot or substitute a fabricated recording.
 
-See evidence/QA-NOTES.md for the actual current verification status.
+**Verified result:** 58/58 actual Chromium browser checks passed on Ubuntu 24.04; 51/51 isolated behavior checks, 19/19 static checks and 4/4 HTTP checks passed. The complete real 11.32-second WebM demo, screenshots, and machine-readable results are in evidence/. See evidence/QA-NOTES.md for details and limitations.
+
+Live demo: https://hannshark.github.io/glimmer-toolbar-visual-coding/solution/

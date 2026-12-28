@@ -1,0 +1,336 @@
+{
+  "method": "Real Chromium browser, native pointer/keyboard/touch via Playwright",
+  "total": 58,
+  "passed": 58,
+  "failed": 0,
+  "tests": [
+    {
+      "test": "six native SVG controls",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "initial selected task and count",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Tab reaches Save and visible focus",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Enter performs Save",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Favorite persists after motion",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Complete updates status",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Filter hides completed tasks",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Filter off restores list",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Search opens and focuses input",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Search filters task list",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "no match disables task-relative commands",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Clear search restores all",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Escape closes and focuses Search",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Space activates simulated Sync",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "actual animationstart + computed duration save",
+      "status": "PASS",
+      "detail": "260ms"
+    },
+    {
+      "test": "animation cleared save",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "actual animationstart + computed duration search",
+      "status": "PASS",
+      "detail": "240ms"
+    },
+    {
+      "test": "animation cleared search",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "actual animationstart + computed duration favorite",
+      "status": "PASS",
+      "detail": "280ms"
+    },
+    {
+      "test": "animation cleared favorite",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "actual animationstart + computed duration sync",
+      "status": "PASS",
+      "detail": "320ms"
+    },
+    {
+      "test": "animation cleared sync",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "actual animationstart + computed duration complete",
+      "status": "PASS",
+      "detail": "260ms"
+    },
+    {
+      "test": "animation cleared complete",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "actual animationstart + computed duration filter",
+      "status": "PASS",
+      "detail": "240ms"
+    },
+    {
+      "test": "animation cleared filter",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "rapid Sync repeats clear correctly",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "disable in-flight cancels animation",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "disabled actions do not mutate log",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "re-enabled",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "manual reduced keeps semantics and zero decoration",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "OS reduced preference overrides manual off",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "responsive 1440px",
+      "status": "PASS",
+      "detail": "{'width': 104.40625, 'height': 80, 'x': 169, 'right': 273.40625}"
+    },
+    {
+      "test": "responsive 1024px",
+      "status": "PASS",
+      "detail": "{'width': 85.9375, 'height': 80, 'x': 49, 'right': 134.9375}"
+    },
+    {
+      "test": "responsive 820px",
+      "status": "PASS",
+      "detail": "{'width': 243.328125, 'height': 76, 'x': 37, 'right': 280.328125}"
+    },
+    {
+      "test": "responsive 390px",
+      "status": "PASS",
+      "detail": "{'width': 100, 'height': 76, 'x': 37, 'right': 137}"
+    },
+    {
+      "test": "responsive 320px",
+      "status": "PASS",
+      "detail": "{'width': 84, 'height': 76, 'x': 26, 'right': 110}"
+    },
+    {
+      "test": "no uncaught JS errors or external requests",
+      "status": "PASS",
+      "detail": "[][]"
+    },
+    {
+      "test": "real touch Favorite",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "real touch Complete in manual reduced mode",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "one mouse activation save",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "one mouse activation search",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "one mouse activation favorite",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "one mouse activation sync",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "one mouse activation complete",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "one mouse activation filter",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "one keyboard activation save",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "one keyboard activation search",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "one keyboard activation favorite",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "one keyboard activation sync",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "one keyboard activation complete",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "one keyboard activation filter",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "one touch activation save",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "one touch activation search",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "one touch activation favorite",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "one touch activation sync",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "one touch activation complete",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "one touch activation filter",
+      "status": "PASS",
+      "detail": ""
+    }
+  ],
+  "timing": [
+    {
+      "id": "save",
+      "animation": "save-confirm",
+      "declaredMs": 260,
+      "computedMs": 260
+    },
+    {
+      "id": "search",
+      "animation": "search-focus",
+      "declaredMs": 240,
+      "computedMs": 240
+    },
+    {
+      "id": "favorite",
+      "animation": "favorite-pop",
+      "declaredMs": 280,
+      "computedMs": 280
+    },
+    {
+      "id": "sync",
+      "animation": "sync-spin",
+      "declaredMs": 320,
+      "computedMs": 320
+    },
+    {
+      "id": "complete",
+      "animation": "complete-check",
+      "declaredMs": 260,
+      "computedMs": 260
+    },
+    {
+      "id": "filter",
+      "animation": "filter-shift",
+      "declaredMs": 240,
+      "computedMs": 240
+    }
+  ]
+}
