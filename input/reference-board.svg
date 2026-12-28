@@ -1,0 +1,218 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1050" viewBox="0 0 1200 1050" role="img" aria-labelledby="title desc">
+<title id="title">Glimmer Toolbar — original icon state reference</title><desc id="desc">Six original vector icons with default, keyboard focus, active and disabled states, plus their timings.</desc>
+<style>text{font-family:Arial,Helvetica,sans-serif;fill:#e5e8f2}.mono{font-family:monospace}</style>
+<rect x="0" y="0" width="1200" height="1050" rx="0" fill="#101522" stroke="none" stroke-width="1"/>
+<rect x="34" y="32" width="1132" height="986" rx="24" fill="#182033" stroke="#344058" stroke-width="1"/>
+<text x="69" y="81" fill="#c5b7ff" style="fill:#c5b7ff" font-size="12" font-weight="700" text-anchor="start" letter-spacing="2.4">GLIMMER  /  INTERACTION STUDIES 01</text>
+<text x="69" y="131" fill="#e5e8f2" style="fill:#e5e8f2" font-size="38" font-weight="700" text-anchor="start" >Small gestures. Clear intent.</text>
+<text x="69" y="163" fill="#a7b2cc" style="fill:#a7b2cc" font-size="14" font-weight="400" text-anchor="start" >Original vector reference · 24-unit viewBox · rounded 1.65 stroke · four visual states</text>
+<rect x="948" y="60" width="184" height="82" rx="12" fill="#242d44" stroke="#4b5779" stroke-width="1"/>
+<text x="963" y="87" fill="#c5b7ff" style="fill:#c5b7ff" font-size="12" font-weight="700" text-anchor="start" >6 ICON TYPES</text>
+<text x="963" y="113" fill="#76dbbd" style="fill:#76dbbd" font-size="20" font-weight="700" text-anchor="start" >200–350 ms</text>
+<text x="447" y="210" fill="#a7b2cc" style="fill:#a7b2cc" font-size="12" font-weight="700" text-anchor="middle" letter-spacing="1">DEFAULT</text>
+<text x="447" y="229" fill="#a7b2cc" style="fill:#a7b2cc" font-size="10" font-weight="400" text-anchor="middle" >Available</text>
+<text x="590" y="210" fill="#a7b2cc" style="fill:#a7b2cc" font-size="12" font-weight="700" text-anchor="middle" letter-spacing="1">FOCUS</text>
+<text x="590" y="229" fill="#a7b2cc" style="fill:#a7b2cc" font-size="10" font-weight="400" text-anchor="middle" >Keyboard ring</text>
+<text x="733" y="210" fill="#a7b2cc" style="fill:#a7b2cc" font-size="12" font-weight="700" text-anchor="middle" letter-spacing="1">ACTIVE</text>
+<text x="733" y="229" fill="#a7b2cc" style="fill:#a7b2cc" font-size="10" font-weight="400" text-anchor="middle" >Semantic / in motion</text>
+<text x="876" y="210" fill="#a7b2cc" style="fill:#a7b2cc" font-size="12" font-weight="700" text-anchor="middle" letter-spacing="1">DISABLED</text>
+<text x="876" y="229" fill="#a7b2cc" style="fill:#a7b2cc" font-size="10" font-weight="400" text-anchor="middle" >Unavailable</text>
+<text x="69" y="212" fill="#a7b2cc" style="fill:#a7b2cc" font-size="12" font-weight="700" text-anchor="start" letter-spacing="1">ACTION</text>
+<text x="1013" y="212" fill="#a7b2cc" style="fill:#a7b2cc" font-size="12" font-weight="700" text-anchor="start" letter-spacing="1">MOTION</text>
+<rect x="58" y="247" width="1084" height="92" rx="10" fill="#141c2d" stroke="#303b52" stroke-width="1"/>
+<text x="76" y="279" fill="#e5e8f2" style="fill:#e5e8f2" font-size="19" font-weight="700" text-anchor="start" >Save</text>
+<text x="76" y="301" fill="#a7b2cc" style="fill:#a7b2cc" font-size="12" font-weight="400" text-anchor="start" >Command · returns to idle</text>
+<text x="76" y="322" fill="#c5b7ff" style="fill:#c5b7ff" font-size="11" font-weight="400" text-anchor="start" >Save Confirm</text>
+<rect x="392" y="257" width="110" height="70" rx="12" fill="#202a40" stroke="#3d4965" stroke-width="1"/>
+<g transform="translate(427.2 262) scale(1.65)" fill="none" stroke="#e5e8f2" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+<path d="M5 13.5v5a1.5 1.5 0 0 0 1.5 1.5h11a1.5 1.5 0 0 0 1.5-1.5v-5" fill="none"/>
+<path d="M12 3.8v10.1m-4-4 4 4 4-4" fill="none"/>
+</g>
+<text x="447" y="316" fill="#e5e8f2" style="fill:#e5e8f2" font-size="11" font-weight="600" text-anchor="middle" >Save</text>
+<rect x="532" y="254" width="116" height="76" rx="14" fill="none" stroke="#f4c778" stroke-width="2"/>
+<rect x="535" y="257" width="110" height="70" rx="12" fill="#202a40" stroke="#3d4965" stroke-width="1"/>
+<g transform="translate(570.2 262) scale(1.65)" fill="none" stroke="#e5e8f2" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+<path d="M5 13.5v5a1.5 1.5 0 0 0 1.5 1.5h11a1.5 1.5 0 0 0 1.5-1.5v-5" fill="none"/>
+<path d="M12 3.8v10.1m-4-4 4 4 4-4" fill="none"/>
+</g>
+<text x="590" y="316" fill="#e5e8f2" style="fill:#e5e8f2" font-size="11" font-weight="600" text-anchor="middle" >Save</text>
+<rect x="678" y="257" width="110" height="70" rx="12" fill="#383354" stroke="#8e79d5" stroke-width="1"/>
+<g transform="translate(713.2 262) scale(1.65)" fill="none" stroke="#c5b7ff" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+<path d="M5 13.5v5a1.5 1.5 0 0 0 1.5 1.5h11a1.5 1.5 0 0 0 1.5-1.5v-5" fill="none"/>
+<path d="M12 3.8v10.1m-4-4 4 4 4-4" fill="none"/>
+</g>
+<text x="733" y="316" fill="#c5b7ff" style="fill:#c5b7ff" font-size="11" font-weight="600" text-anchor="middle" >Save</text>
+<circle cx="779" cy="266" r="2.5" fill="#c5b7ff"/>
+<rect x="821" y="257" width="110" height="70" rx="12" fill="#192235" stroke="#303b52" stroke-width="1"/>
+<g transform="translate(856.2 262) scale(1.65)" fill="none" stroke="#a1acc4" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+<path d="M5 13.5v5a1.5 1.5 0 0 0 1.5 1.5h11a1.5 1.5 0 0 0 1.5-1.5v-5" fill="none"/>
+<path d="M12 3.8v10.1m-4-4 4 4 4-4" fill="none"/>
+</g>
+<text x="876" y="316" fill="#a1acc4" style="fill:#a1acc4" font-size="11" font-weight="600" text-anchor="middle" >Save</text>
+<text x="1013" y="282" fill="#76dbbd" style="fill:#76dbbd" font-size="20" font-weight="700" text-anchor="start" >260 ms</text>
+<text x="1013" y="304" fill="#a7b2cc" style="fill:#a7b2cc" font-size="10" font-weight="400" text-anchor="start" >0 ms reduced</text>
+<rect x="58" y="351" width="1084" height="92" rx="10" fill="#141c2d" stroke="#303b52" stroke-width="1"/>
+<text x="76" y="383" fill="#e5e8f2" style="fill:#e5e8f2" font-size="19" font-weight="700" text-anchor="start" >Search</text>
+<text x="76" y="405" fill="#a7b2cc" style="fill:#a7b2cc" font-size="12" font-weight="400" text-anchor="start" >Toggle · persistent state</text>
+<text x="76" y="426" fill="#c5b7ff" style="fill:#c5b7ff" font-size="11" font-weight="400" text-anchor="start" >Search Focus</text>
+<rect x="392" y="361" width="110" height="70" rx="12" fill="#202a40" stroke="#3d4965" stroke-width="1"/>
+<g transform="translate(427.2 366) scale(1.65)" fill="none" stroke="#e5e8f2" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+<path d="M14.7 14.7 20 20" fill="none"/>
+<circle cx="10.5" cy="10.5" r="6.3" fill="none"/>
+</g>
+<text x="447" y="420" fill="#e5e8f2" style="fill:#e5e8f2" font-size="11" font-weight="600" text-anchor="middle" >Search</text>
+<rect x="532" y="358" width="116" height="76" rx="14" fill="none" stroke="#f4c778" stroke-width="2"/>
+<rect x="535" y="361" width="110" height="70" rx="12" fill="#202a40" stroke="#3d4965" stroke-width="1"/>
+<g transform="translate(570.2 366) scale(1.65)" fill="none" stroke="#e5e8f2" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+<path d="M14.7 14.7 20 20" fill="none"/>
+<circle cx="10.5" cy="10.5" r="6.3" fill="none"/>
+</g>
+<text x="590" y="420" fill="#e5e8f2" style="fill:#e5e8f2" font-size="11" font-weight="600" text-anchor="middle" >Search</text>
+<rect x="678" y="361" width="110" height="70" rx="12" fill="#383354" stroke="#8e79d5" stroke-width="1"/>
+<g transform="translate(713.2 366) scale(1.65)" fill="none" stroke="#c5b7ff" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+<path d="M14.7 14.7 20 20" fill="none"/>
+<circle cx="10.5" cy="10.5" r="6.3" fill="none"/>
+</g>
+<text x="733" y="420" fill="#c5b7ff" style="fill:#c5b7ff" font-size="11" font-weight="600" text-anchor="middle" >Search</text>
+<circle cx="779" cy="370" r="2.5" fill="#c5b7ff"/>
+<rect x="821" y="361" width="110" height="70" rx="12" fill="#192235" stroke="#303b52" stroke-width="1"/>
+<g transform="translate(856.2 366) scale(1.65)" fill="none" stroke="#a1acc4" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+<path d="M14.7 14.7 20 20" fill="none"/>
+<circle cx="10.5" cy="10.5" r="6.3" fill="none"/>
+</g>
+<text x="876" y="420" fill="#a1acc4" style="fill:#a1acc4" font-size="11" font-weight="600" text-anchor="middle" >Search</text>
+<text x="1013" y="386" fill="#76dbbd" style="fill:#76dbbd" font-size="20" font-weight="700" text-anchor="start" >240 ms</text>
+<text x="1013" y="408" fill="#a7b2cc" style="fill:#a7b2cc" font-size="10" font-weight="400" text-anchor="start" >0 ms reduced</text>
+<rect x="58" y="455" width="1084" height="92" rx="10" fill="#141c2d" stroke="#303b52" stroke-width="1"/>
+<text x="76" y="487" fill="#e5e8f2" style="fill:#e5e8f2" font-size="19" font-weight="700" text-anchor="start" >Favorite</text>
+<text x="76" y="509" fill="#a7b2cc" style="fill:#a7b2cc" font-size="12" font-weight="400" text-anchor="start" >Toggle · persistent state</text>
+<text x="76" y="530" fill="#c5b7ff" style="fill:#c5b7ff" font-size="11" font-weight="400" text-anchor="start" >Favorite Pop</text>
+<rect x="392" y="465" width="110" height="70" rx="12" fill="#202a40" stroke="#3d4965" stroke-width="1"/>
+<g transform="translate(427.2 470) scale(1.65)" fill="none" stroke="#e5e8f2" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+<path d="m12 3 2.75 5.55 6.13.89-4.44 4.33 1.05 6.11L12 17l-5.49 2.88 1.05-6.11-4.44-4.33 6.13-.89L12 3Z" fill="none"/>
+</g>
+<text x="447" y="524" fill="#e5e8f2" style="fill:#e5e8f2" font-size="11" font-weight="600" text-anchor="middle" >Favorite</text>
+<rect x="532" y="462" width="116" height="76" rx="14" fill="none" stroke="#f4c778" stroke-width="2"/>
+<rect x="535" y="465" width="110" height="70" rx="12" fill="#202a40" stroke="#3d4965" stroke-width="1"/>
+<g transform="translate(570.2 470) scale(1.65)" fill="none" stroke="#e5e8f2" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+<path d="m12 3 2.75 5.55 6.13.89-4.44 4.33 1.05 6.11L12 17l-5.49 2.88 1.05-6.11-4.44-4.33 6.13-.89L12 3Z" fill="none"/>
+</g>
+<text x="590" y="524" fill="#e5e8f2" style="fill:#e5e8f2" font-size="11" font-weight="600" text-anchor="middle" >Favorite</text>
+<rect x="678" y="465" width="110" height="70" rx="12" fill="#383354" stroke="#8e79d5" stroke-width="1"/>
+<g transform="translate(713.2 470) scale(1.65)" fill="none" stroke="#c5b7ff" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+<path d="m12 3 2.75 5.55 6.13.89-4.44 4.33 1.05 6.11L12 17l-5.49 2.88 1.05-6.11-4.44-4.33 6.13-.89L12 3Z" fill="#c5b7ff"/>
+</g>
+<text x="733" y="524" fill="#c5b7ff" style="fill:#c5b7ff" font-size="11" font-weight="600" text-anchor="middle" >Favorite</text>
+<circle cx="779" cy="474" r="2.5" fill="#c5b7ff"/>
+<rect x="821" y="465" width="110" height="70" rx="12" fill="#192235" stroke="#303b52" stroke-width="1"/>
+<g transform="translate(856.2 470) scale(1.65)" fill="none" stroke="#a1acc4" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+<path d="m12 3 2.75 5.55 6.13.89-4.44 4.33 1.05 6.11L12 17l-5.49 2.88 1.05-6.11-4.44-4.33 6.13-.89L12 3Z" fill="none"/>
+</g>
+<text x="876" y="524" fill="#a1acc4" style="fill:#a1acc4" font-size="11" font-weight="600" text-anchor="middle" >Favorite</text>
+<text x="1013" y="490" fill="#76dbbd" style="fill:#76dbbd" font-size="20" font-weight="700" text-anchor="start" >280 ms</text>
+<text x="1013" y="512" fill="#a7b2cc" style="fill:#a7b2cc" font-size="10" font-weight="400" text-anchor="start" >0 ms reduced</text>
+<rect x="58" y="559" width="1084" height="92" rx="10" fill="#141c2d" stroke="#303b52" stroke-width="1"/>
+<text x="76" y="591" fill="#e5e8f2" style="fill:#e5e8f2" font-size="19" font-weight="700" text-anchor="start" >Sync</text>
+<text x="76" y="613" fill="#a7b2cc" style="fill:#a7b2cc" font-size="12" font-weight="400" text-anchor="start" >Command · returns to idle</text>
+<text x="76" y="634" fill="#c5b7ff" style="fill:#c5b7ff" font-size="11" font-weight="400" text-anchor="start" >Sync Spin</text>
+<rect x="392" y="569" width="110" height="70" rx="12" fill="#202a40" stroke="#3d4965" stroke-width="1"/>
+<g transform="translate(427.2 574) scale(1.65)" fill="none" stroke="#e5e8f2" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+<path d="M19.2 7.8a8 8 0 0 0-13.9-2L3.5 8m0 0V3.8M3.5 8h4.2M4.8 16.2a8 8 0 0 0 13.9 2l1.8-2.2m0 0v4.2m0-4.2h-4.2" fill="none"/>
+</g>
+<text x="447" y="628" fill="#e5e8f2" style="fill:#e5e8f2" font-size="11" font-weight="600" text-anchor="middle" >Sync</text>
+<rect x="532" y="566" width="116" height="76" rx="14" fill="none" stroke="#f4c778" stroke-width="2"/>
+<rect x="535" y="569" width="110" height="70" rx="12" fill="#202a40" stroke="#3d4965" stroke-width="1"/>
+<g transform="translate(570.2 574) scale(1.65)" fill="none" stroke="#e5e8f2" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+<path d="M19.2 7.8a8 8 0 0 0-13.9-2L3.5 8m0 0V3.8M3.5 8h4.2M4.8 16.2a8 8 0 0 0 13.9 2l1.8-2.2m0 0v4.2m0-4.2h-4.2" fill="none"/>
+</g>
+<text x="590" y="628" fill="#e5e8f2" style="fill:#e5e8f2" font-size="11" font-weight="600" text-anchor="middle" >Sync</text>
+<rect x="678" y="569" width="110" height="70" rx="12" fill="#383354" stroke="#8e79d5" stroke-width="1"/>
+<g transform="translate(713.2 574) scale(1.65)" fill="none" stroke="#c5b7ff" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+<path d="M19.2 7.8a8 8 0 0 0-13.9-2L3.5 8m0 0V3.8M3.5 8h4.2M4.8 16.2a8 8 0 0 0 13.9 2l1.8-2.2m0 0v4.2m0-4.2h-4.2" fill="none"/>
+</g>
+<text x="733" y="628" fill="#c5b7ff" style="fill:#c5b7ff" font-size="11" font-weight="600" text-anchor="middle" >Sync</text>
+<circle cx="779" cy="578" r="2.5" fill="#c5b7ff"/>
+<rect x="821" y="569" width="110" height="70" rx="12" fill="#192235" stroke="#303b52" stroke-width="1"/>
+<g transform="translate(856.2 574) scale(1.65)" fill="none" stroke="#a1acc4" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+<path d="M19.2 7.8a8 8 0 0 0-13.9-2L3.5 8m0 0V3.8M3.5 8h4.2M4.8 16.2a8 8 0 0 0 13.9 2l1.8-2.2m0 0v4.2m0-4.2h-4.2" fill="none"/>
+</g>
+<text x="876" y="628" fill="#a1acc4" style="fill:#a1acc4" font-size="11" font-weight="600" text-anchor="middle" >Sync</text>
+<text x="1013" y="594" fill="#76dbbd" style="fill:#76dbbd" font-size="20" font-weight="700" text-anchor="start" >320 ms</text>
+<text x="1013" y="616" fill="#a7b2cc" style="fill:#a7b2cc" font-size="10" font-weight="400" text-anchor="start" >0 ms reduced</text>
+<rect x="58" y="663" width="1084" height="92" rx="10" fill="#141c2d" stroke="#303b52" stroke-width="1"/>
+<text x="76" y="695" fill="#e5e8f2" style="fill:#e5e8f2" font-size="19" font-weight="700" text-anchor="start" >Complete</text>
+<text x="76" y="717" fill="#a7b2cc" style="fill:#a7b2cc" font-size="12" font-weight="400" text-anchor="start" >Toggle · persistent state</text>
+<text x="76" y="738" fill="#c5b7ff" style="fill:#c5b7ff" font-size="11" font-weight="400" text-anchor="start" >Complete Check</text>
+<rect x="392" y="673" width="110" height="70" rx="12" fill="#202a40" stroke="#3d4965" stroke-width="1"/>
+<g transform="translate(427.2 678) scale(1.65)" fill="none" stroke="#e5e8f2" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="12" cy="12" r="8.5" fill="none"/>
+<path d="m8.2 12 2.5 2.6 5.3-5.4" fill="none"/>
+</g>
+<text x="447" y="732" fill="#e5e8f2" style="fill:#e5e8f2" font-size="11" font-weight="600" text-anchor="middle" >Complete</text>
+<rect x="532" y="670" width="116" height="76" rx="14" fill="none" stroke="#f4c778" stroke-width="2"/>
+<rect x="535" y="673" width="110" height="70" rx="12" fill="#202a40" stroke="#3d4965" stroke-width="1"/>
+<g transform="translate(570.2 678) scale(1.65)" fill="none" stroke="#e5e8f2" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="12" cy="12" r="8.5" fill="none"/>
+<path d="m8.2 12 2.5 2.6 5.3-5.4" fill="none"/>
+</g>
+<text x="590" y="732" fill="#e5e8f2" style="fill:#e5e8f2" font-size="11" font-weight="600" text-anchor="middle" >Complete</text>
+<rect x="678" y="673" width="110" height="70" rx="12" fill="#234339" stroke="#569f8a" stroke-width="1"/>
+<g transform="translate(713.2 678) scale(1.65)" fill="none" stroke="#76dbbd" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="12" cy="12" r="8.5" fill="none"/>
+<path d="m8.2 12 2.5 2.6 5.3-5.4" fill="none"/>
+</g>
+<text x="733" y="732" fill="#76dbbd" style="fill:#76dbbd" font-size="11" font-weight="600" text-anchor="middle" >Complete</text>
+<circle cx="779" cy="682" r="2.5" fill="#76dbbd"/>
+<rect x="821" y="673" width="110" height="70" rx="12" fill="#192235" stroke="#303b52" stroke-width="1"/>
+<g transform="translate(856.2 678) scale(1.65)" fill="none" stroke="#a1acc4" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="12" cy="12" r="8.5" fill="none"/>
+<path d="m8.2 12 2.5 2.6 5.3-5.4" fill="none"/>
+</g>
+<text x="876" y="732" fill="#a1acc4" style="fill:#a1acc4" font-size="11" font-weight="600" text-anchor="middle" >Complete</text>
+<text x="1013" y="698" fill="#76dbbd" style="fill:#76dbbd" font-size="20" font-weight="700" text-anchor="start" >260 ms</text>
+<text x="1013" y="720" fill="#a7b2cc" style="fill:#a7b2cc" font-size="10" font-weight="400" text-anchor="start" >0 ms reduced</text>
+<rect x="58" y="767" width="1084" height="92" rx="10" fill="#141c2d" stroke="#303b52" stroke-width="1"/>
+<text x="76" y="799" fill="#e5e8f2" style="fill:#e5e8f2" font-size="19" font-weight="700" text-anchor="start" >Filter</text>
+<text x="76" y="821" fill="#a7b2cc" style="fill:#a7b2cc" font-size="12" font-weight="400" text-anchor="start" >Toggle · persistent state</text>
+<text x="76" y="842" fill="#c5b7ff" style="fill:#c5b7ff" font-size="11" font-weight="400" text-anchor="start" >Filter Shift</text>
+<rect x="392" y="777" width="110" height="70" rx="12" fill="#202a40" stroke="#3d4965" stroke-width="1"/>
+<g transform="translate(427.2 782) scale(1.65)" fill="none" stroke="#e5e8f2" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+<path d="M4 6h16M4 12h16M4 18h16" fill="none"/>
+<circle cx="9" cy="6" r="1.9" fill="#202a40"/>
+<circle cx="15" cy="12" r="1.9" fill="#202a40"/>
+<circle cx="8" cy="18" r="1.9" fill="#202a40"/>
+</g>
+<text x="447" y="836" fill="#e5e8f2" style="fill:#e5e8f2" font-size="11" font-weight="600" text-anchor="middle" >Filter</text>
+<rect x="532" y="774" width="116" height="76" rx="14" fill="none" stroke="#f4c778" stroke-width="2"/>
+<rect x="535" y="777" width="110" height="70" rx="12" fill="#202a40" stroke="#3d4965" stroke-width="1"/>
+<g transform="translate(570.2 782) scale(1.65)" fill="none" stroke="#e5e8f2" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+<path d="M4 6h16M4 12h16M4 18h16" fill="none"/>
+<circle cx="9" cy="6" r="1.9" fill="#202a40"/>
+<circle cx="15" cy="12" r="1.9" fill="#202a40"/>
+<circle cx="8" cy="18" r="1.9" fill="#202a40"/>
+</g>
+<text x="590" y="836" fill="#e5e8f2" style="fill:#e5e8f2" font-size="11" font-weight="600" text-anchor="middle" >Filter</text>
+<rect x="678" y="777" width="110" height="70" rx="12" fill="#383354" stroke="#8e79d5" stroke-width="1"/>
+<g transform="translate(713.2 782) scale(1.65)" fill="none" stroke="#c5b7ff" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+<path d="M4 6h16M4 12h16M4 18h16" fill="none"/>
+<circle cx="9" cy="6" r="1.9" fill="#c5b7ff"/>
+<circle cx="15" cy="12" r="1.9" fill="#c5b7ff"/>
+<circle cx="8" cy="18" r="1.9" fill="#c5b7ff"/>
+</g>
+<text x="733" y="836" fill="#c5b7ff" style="fill:#c5b7ff" font-size="11" font-weight="600" text-anchor="middle" >Filter</text>
+<circle cx="779" cy="786" r="2.5" fill="#c5b7ff"/>
+<rect x="821" y="777" width="110" height="70" rx="12" fill="#192235" stroke="#303b52" stroke-width="1"/>
+<g transform="translate(856.2 782) scale(1.65)" fill="none" stroke="#a1acc4" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+<path d="M4 6h16M4 12h16M4 18h16" fill="none"/>
+<circle cx="9" cy="6" r="1.9" fill="#192235"/>
+<circle cx="15" cy="12" r="1.9" fill="#192235"/>
+<circle cx="8" cy="18" r="1.9" fill="#192235"/>
+</g>
+<text x="876" y="836" fill="#a1acc4" style="fill:#a1acc4" font-size="11" font-weight="600" text-anchor="middle" >Filter</text>
+<text x="1013" y="802" fill="#76dbbd" style="fill:#76dbbd" font-size="20" font-weight="700" text-anchor="start" >240 ms</text>
+<text x="1013" y="824" fill="#a7b2cc" style="fill:#a7b2cc" font-size="10" font-weight="400" text-anchor="start" >0 ms reduced</text>
+<text x="69" y="906" fill="#c5b7ff" style="fill:#c5b7ff" font-size="12" font-weight="700" text-anchor="start" letter-spacing="1.2">STATE CONTRACT</text>
+<text x="69" y="930" fill="#e5e8f2" style="fill:#e5e8f2" font-size="14" font-weight="400" text-anchor="start" >Focus: amber outline · Active: violet (completion mint) · Disabled: muted native button</text>
+<text x="69" y="954" fill="#a7b2cc" style="fill:#a7b2cc" font-size="12" font-weight="400" text-anchor="start" >Command motion returns to idle; toggles keep their semantic state. Reduced motion keeps meaning and feedback.</text>
+<text x="69" y="984" fill="#a7b2cc" style="fill:#a7b2cc" font-size="11" font-weight="400" text-anchor="start" >Original design input, not a screenshot or third-party asset. Timing and geometry in motion-spec.json.</text>
+</svg>

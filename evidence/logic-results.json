@@ -1,0 +1,211 @@
+{
+  "method": "Actual production JavaScript in an isolated Node DOM/event/timer harness. Not a browser-rendering or native input test.",
+  "total": 51,
+  "passed": 51,
+  "tests": [
+    {
+      "test": "6 original icons and 4 task controls",
+      "status": "PASS"
+    },
+    {
+      "test": "each icon SVG has source viewBox and native aria label",
+      "status": "PASS"
+    },
+    {
+      "test": "duration tokens match source data",
+      "status": "PASS"
+    },
+    {
+      "test": "initial selection and open count",
+      "status": "PASS"
+    },
+    {
+      "test": "initial toggle semantics",
+      "status": "PASS"
+    },
+    {
+      "test": "save writes actual local demo snapshot",
+      "status": "PASS"
+    },
+    {
+      "test": "command active and busy during animation",
+      "status": "PASS"
+    },
+    {
+      "test": "save animation remains before deadline",
+      "status": "PASS"
+    },
+    {
+      "test": "save returns to idle at 260ms",
+      "status": "PASS"
+    },
+    {
+      "test": "favorite toggles selected task + active",
+      "status": "PASS"
+    },
+    {
+      "test": "favorite remains active after motion",
+      "status": "PASS"
+    },
+    {
+      "test": "second favorite removes flag",
+      "status": "PASS"
+    },
+    {
+      "test": "complete updates task count and state",
+      "status": "PASS"
+    },
+    {
+      "test": "completion persists",
+      "status": "PASS"
+    },
+    {
+      "test": "filter hides completed and selects visible task",
+      "status": "PASS"
+    },
+    {
+      "test": "filter remains active",
+      "status": "PASS"
+    },
+    {
+      "test": "filter off restores four tasks",
+      "status": "PASS"
+    },
+    {
+      "test": "search opens and focuses real input",
+      "status": "PASS"
+    },
+    {
+      "test": "search matches title",
+      "status": "PASS"
+    },
+    {
+      "test": "empty search disables task-relative actions",
+      "status": "PASS"
+    },
+    {
+      "test": "clear search restores all tasks and selected task",
+      "status": "PASS"
+    },
+    {
+      "test": "escape closes search and restores focus",
+      "status": "PASS"
+    },
+    {
+      "test": "sync status explicitly simulated and no-network",
+      "status": "PASS"
+    },
+    {
+      "test": "rapid repeats keep one timer per icon",
+      "status": "PASS"
+    },
+    {
+      "test": "latest repeat still active before own deadline",
+      "status": "PASS"
+    },
+    {
+      "test": "latest repeat ends normally",
+      "status": "PASS"
+    },
+    {
+      "test": "disabling during motion cancels timer and all native buttons",
+      "status": "PASS"
+    },
+    {
+      "test": "disabled clicks neither log nor mutate",
+      "status": "PASS"
+    },
+    {
+      "test": "re-enabled native actions available",
+      "status": "PASS"
+    },
+    {
+      "test": "manual reduced cancels animation and changes effective duration",
+      "status": "PASS"
+    },
+    {
+      "test": "manual reduced preserves toggle feedback",
+      "status": "PASS"
+    },
+    {
+      "test": "manual reduced off",
+      "status": "PASS"
+    },
+    {
+      "test": "OS reduced takes precedence",
+      "status": "PASS"
+    },
+    {
+      "test": "restoring OS preference restores animation",
+      "status": "PASS"
+    },
+    {
+      "test": "save current favorite state genuinely persisted",
+      "status": "PASS"
+    },
+    {
+      "test": "recent events bounded four",
+      "status": "PASS"
+    },
+    {
+      "test": "page reinitialization restores saved demo state",
+      "status": "PASS"
+    },
+    {
+      "test": "reset restores original and clears local storage",
+      "status": "PASS"
+    },
+    {
+      "test": "reset restores selection and preview switches",
+      "status": "PASS"
+    },
+    {
+      "test": "save uses exact 260ms lifecycle",
+      "status": "PASS"
+    },
+    {
+      "test": "save clears animation without stale timer",
+      "status": "PASS"
+    },
+    {
+      "test": "search uses exact 240ms lifecycle",
+      "status": "PASS"
+    },
+    {
+      "test": "search clears animation without stale timer",
+      "status": "PASS"
+    },
+    {
+      "test": "favorite uses exact 280ms lifecycle",
+      "status": "PASS"
+    },
+    {
+      "test": "favorite clears animation without stale timer",
+      "status": "PASS"
+    },
+    {
+      "test": "sync uses exact 320ms lifecycle",
+      "status": "PASS"
+    },
+    {
+      "test": "sync clears animation without stale timer",
+      "status": "PASS"
+    },
+    {
+      "test": "complete uses exact 260ms lifecycle",
+      "status": "PASS"
+    },
+    {
+      "test": "complete clears animation without stale timer",
+      "status": "PASS"
+    },
+    {
+      "test": "filter uses exact 240ms lifecycle",
+      "status": "PASS"
+    },
+    {
+      "test": "filter clears animation without stale timer",
+      "status": "PASS"
+    }
+  ]
+}

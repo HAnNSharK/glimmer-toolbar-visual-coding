@@ -1,0 +1,22 @@
+[
+  {
+    "path": "solution/",
+    "status": "PASS",
+    "httpStatus": 200
+  },
+  {
+    "path": "solution/style.css",
+    "status": "PASS",
+    "httpStatus": 200
+  },
+  {
+    "path": "solution/app.js",
+    "status": "PASS",
+    "httpStatus": 200
+  },
+  {
+    "path": "input/motion-spec.json",
+    "status": "PASS",
+    "httpStatus": 200
+  }
+]

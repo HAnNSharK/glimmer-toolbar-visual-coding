@@ -1,0 +1,20 @@
+PASS six unique icon IDs 
+PASS six unique motion names 
+PASS six durations in 200–350ms 
+PASS standalone vector specification 
+PASS CSS motion keyframe save 
+PASS CSS motion keyframe search 
+PASS CSS motion keyframe favorite 
+PASS CSS motion keyframe sync 
+PASS CSS motion keyframe complete 
+PASS CSS motion keyframe filter 
+PASS reference has 24 vector icon groups 
+PASS SVG reproducibility 
+PASS contrast default text 11.70:1 vs 4.5:1
+PASS contrast secondary text 7.64:1 vs 4.5:1
+PASS contrast active icon/text 6.55:1 vs 4.5:1
+PASS contrast complete icon/text 6.54:1 vs 4.5:1
+PASS contrast focus ring 9.06:1 vs 3:1
+PASS contrast disabled label 6.97:1 vs 4.5:1
+PASS OS and manual reduced motion CSS 
+19/19 PASS

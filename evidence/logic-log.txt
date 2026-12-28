@@ -1,0 +1,52 @@
+PASS 6 original icons and 4 task controls
+PASS each icon SVG has source viewBox and native aria label
+PASS duration tokens match source data
+PASS initial selection and open count
+PASS initial toggle semantics
+PASS save writes actual local demo snapshot
+PASS command active and busy during animation
+PASS save animation remains before deadline
+PASS save returns to idle at 260ms
+PASS favorite toggles selected task + active
+PASS favorite remains active after motion
+PASS second favorite removes flag
+PASS complete updates task count and state
+PASS completion persists
+PASS filter hides completed and selects visible task
+PASS filter remains active
+PASS filter off restores four tasks
+PASS search opens and focuses real input
+PASS search matches title
+PASS empty search disables task-relative actions
+PASS clear search restores all tasks and selected task
+PASS escape closes search and restores focus
+PASS sync status explicitly simulated and no-network
+PASS rapid repeats keep one timer per icon
+PASS latest repeat still active before own deadline
+PASS latest repeat ends normally
+PASS disabling during motion cancels timer and all native buttons
+PASS disabled clicks neither log nor mutate
+PASS re-enabled native actions available
+PASS manual reduced cancels animation and changes effective duration
+PASS manual reduced preserves toggle feedback
+PASS manual reduced off
+PASS OS reduced takes precedence
+PASS restoring OS preference restores animation
+PASS save current favorite state genuinely persisted
+PASS recent events bounded four
+PASS page reinitialization restores saved demo state
+PASS reset restores original and clears local storage
+PASS reset restores selection and preview switches
+PASS save uses exact 260ms lifecycle
+PASS save clears animation without stale timer
+PASS search uses exact 240ms lifecycle
+PASS search clears animation without stale timer
+PASS favorite uses exact 280ms lifecycle
+PASS favorite clears animation without stale timer
+PASS sync uses exact 320ms lifecycle
+PASS sync clears animation without stale timer
+PASS complete uses exact 260ms lifecycle
+PASS complete clears animation without stale timer
+PASS filter uses exact 240ms lifecycle
+PASS filter clears animation without stale timer
+51/51 PASS

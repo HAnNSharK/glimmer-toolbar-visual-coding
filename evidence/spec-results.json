@@ -1,0 +1,101 @@
+{
+  "total": 19,
+  "passed": 19,
+  "tests": [
+    {
+      "test": "six unique icon IDs",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "six unique motion names",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "six durations in 200\u2013350ms",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "standalone vector specification",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "CSS motion keyframe save",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "CSS motion keyframe search",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "CSS motion keyframe favorite",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "CSS motion keyframe sync",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "CSS motion keyframe complete",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "CSS motion keyframe filter",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "reference has 24 vector icon groups",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "SVG reproducibility",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "contrast default text",
+      "status": "PASS",
+      "detail": "11.70:1 vs 4.5:1"
+    },
+    {
+      "test": "contrast secondary text",
+      "status": "PASS",
+      "detail": "7.64:1 vs 4.5:1"
+    },
+    {
+      "test": "contrast active icon/text",
+      "status": "PASS",
+      "detail": "6.55:1 vs 4.5:1"
+    },
+    {
+      "test": "contrast complete icon/text",
+      "status": "PASS",
+      "detail": "6.54:1 vs 4.5:1"
+    },
+    {
+      "test": "contrast focus ring",
+      "status": "PASS",
+      "detail": "9.06:1 vs 3:1"
+    },
+    {
+      "test": "contrast disabled label",
+      "status": "PASS",
+      "detail": "6.97:1 vs 4.5:1"
+    },
+    {
+      "test": "OS and manual reduced motion CSS",
+      "status": "PASS",
+      "detail": ""
+    }
+  ]
+}

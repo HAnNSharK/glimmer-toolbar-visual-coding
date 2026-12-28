@@ -1,0 +1,26 @@
+{
+  "schemaVersion":1,
+  "title":"Glimmer Toolbar",
+  "viewBox":"0 0 24 24",
+  "strokeWidth":1.65,
+  "strokeLinecap":"round",
+  "strokeLinejoin":"round",
+  "palette":{"background":"#101522","panel":"#182033","button":"#202a40","default":"#e5e8f2","active":"#c5b7ff","focus":"#f4c778","disabled":"#a1acc4","success":"#76dbbd"},
+  "reducedMotion":{"durationMs":0,"rule":"Manual OR OS preference; preserve all semantic state and feedback."},
+  "disabled":{"rule":"Native disabled button; no dispatch; cancel decorative motion."},
+  "icons":[
+    {"id":"save","label":"Save","kind":"command","durationMs":260,"motion":"save-confirm","description":"Arrow nudges toward the tray; brief confirmation glow.","paths":[{"d":"M5 13.5v5a1.5 1.5 0 0 0 1.5 1.5h11a1.5 1.5 0 0 0 1.5-1.5v-5","part":"base"},{"d":"M12 3.8v10.1m-4-4 4 4 4-4","part":"glyph"}]},
+    {"id":"search","label":"Search","kind":"toggle","durationMs":240,"motion":"search-focus","description":"Lens grows subtly; active search remains indicated.","paths":[{"d":"M14.7 14.7 20 20","part":"base"},{"circle":{"cx":10.5,"cy":10.5,"r":6.3},"part":"glyph"}]},
+    {"id":"favorite","label":"Favorite","kind":"toggle","durationMs":280,"motion":"favorite-pop","description":"Star pulses; a filled star indicates persistent favorite state.","paths":[{"d":"m12 3 2.75 5.55 6.13.89-4.44 4.33 1.05 6.11L12 17l-5.49 2.88 1.05-6.11-4.44-4.33 6.13-.89L12 3Z","part":"glyph"}]},
+    {"id":"sync","label":"Sync","kind":"command","durationMs":320,"motion":"sync-spin","description":"Circular arrows make one smooth rotation for local simulated sync.","paths":[{"d":"M19.2 7.8a8 8 0 0 0-13.9-2L3.5 8m0 0V3.8M3.5 8h4.2M4.8 16.2a8 8 0 0 0 13.9 2l1.8-2.2m0 0v4.2m0-4.2h-4.2","part":"glyph"}]},
+    {"id":"complete","label":"Complete","kind":"toggle","durationMs":260,"motion":"complete-check","description":"The check mark draws in; completion persists.","paths":[{"circle":{"cx":12,"cy":12,"r":8.5},"part":"base"},{"d":"m8.2 12 2.5 2.6 5.3-5.4","part":"glyph"}]},
+    {"id":"filter","label":"Filter","kind":"toggle","durationMs":240,"motion":"filter-shift","description":"Slider knobs shift; completed tasks become hidden.","paths":[{"d":"M4 6h16M4 12h16M4 18h16","part":"base"},{"circle":{"cx":9,"cy":6,"r":1.9},"part":"knob upper"},{"circle":{"cx":15,"cy":12,"r":1.9},"part":"knob middle"},{"circle":{"cx":8,"cy":18,"r":1.9},"part":"knob lower"}]}
+  ],
+  "tasks":[
+    {"id":"t1","title":"Map onboarding flow","project":"Product","done":false,"favorite":true},
+    {"id":"t2","title":"Review motion tokens","project":"Design system","done":false,"favorite":false},
+    {"id":"t3","title":"Check keyboard navigation","project":"Accessibility","done":false,"favorite":false},
+    {"id":"t4","title":"Archive sprint notes","project":"Operations","done":true,"favorite":false}
+  ],
+  "initialSelected":"t2"
+}

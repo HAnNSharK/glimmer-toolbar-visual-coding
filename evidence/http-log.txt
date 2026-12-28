@@ -1,0 +1,4 @@
+PASS solution/ HTTP 200
+PASS solution/style.css HTTP 200
+PASS solution/app.js HTTP 200
+PASS input/motion-spec.json HTTP 200

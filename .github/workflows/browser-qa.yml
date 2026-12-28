@@ -1,0 +1,36 @@
+name: Browser acceptance
+on:
+  push:
+    paths:
+      - 'solution/**'
+      - 'input/**'
+      - 'tests/**'
+      - '.github/workflows/browser-qa.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  chromium:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install QA-only browser
+        run: |
+          python -m pip install playwright==1.55.0
+          python -m playwright install --with-deps chromium
+      - name: Run browser acceptance
+        run: python tests/verify_browser.py
+      - name: Capture six-action recording
+        if: success()
+        run: python tests/record_browser.py
+      - name: Preserve actual evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: glimmer-browser-evidence
+          path: evidence/
+          if-no-files-found: error
